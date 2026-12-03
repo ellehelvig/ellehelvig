@@ -8,7 +8,7 @@ I'm an HR and talent strategist with 10+ years in enterprise technology, includi
 
 M.S. · SHRM-SCP · Open to talent, AI enablement, and HR transformation leadership roles
 
-[LinkedIn](https://www.linkedin.com/in/ellehelvig/) · [Portfolio](https://ellehelvig.github.io/) · [Email](mailto:ellehelvig@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ellehelvig/) · [Portfolio](https://ellehelvig.github.io/)
 
 ## Selected work
 
