@@ -25,7 +25,7 @@ The current generator was added in [commit 3150203](https://github.com/ellehelvi
 
 ## Screenshots
 
-Every `assets/review` PNG and current `docs/review/2026-11-03` JPEG is listed separately in [NOTICE](../NOTICE). Existing PNGs are historical review records from the prior redesign; the new JPEGs are Playwright captures from this review. None is labeled an MIT design asset. Personal material, third-party interfaces, and historical font choices remain excluded. No standalone portrait or third-party template file is tracked in the current tree.
+Historical design-review PNGs and JPEGs were preserved in a verified private archive and removed from the current public tree on 10 December 2026. Their historical paths remain listed in [NOTICE](../NOTICE), and the rights exclusions still apply. New local review captures are ignored. Current profile and project assets remain public.
 
 ## Teal visual refresh, 13 November 2026
 

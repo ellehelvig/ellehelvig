@@ -27,6 +27,6 @@ Use a 4 px spacing unit, 40 to 64 px content insets, 16 px frame radius, 8 px ch
 
 All banners and cards retain four variants and the 600 px breakpoint. Every README image has meaningful alt text. Project evidence remains visible and unchanged. No animation is used; reduced-motion preferences need no special fallback. All labels are static. Decorative grids may have low contrast; meaningful borders and text are measured separately in the validation report.
 
-Regenerate profile assets with `python3 scripts/generate_brand_assets.py`. Export each committed project social SVG at its intrinsic 1280 by 640 size, for example `sharp -i assets/social-preview.svg -o assets/social-preview.png` when sharp-cli is installed. The implementation used the sharp JavaScript API, `await sharp(source).png().toFile(destination)`, with no resize. Review PNGs live in `assets/review/`.
+Regenerate profile assets with `python3 scripts/generate_brand_assets.py`. Export each committed project social SVG at its intrinsic 1280 by 640 size, for example `sharp -i assets/social-preview.svg -o assets/social-preview.png` when sharp-cli is installed. The implementation used the sharp JavaScript API, `await sharp(source).png().toFile(destination)`, with no resize. Keep design-review captures in a private local archive. `assets/review/` and `docs/review/` are ignored so new captures are not committed.
 
-See [the inventory](redesign-inventory.md), [prompt review](redesign-prompt-review.md), and [validation report](redesign-validation.md).
+Historical redesign prompts, inventories, validation notes and comparison captures were archived privately on 10 December 2026. See the [asset-origin inventory](asset-origin.md) for current provenance.

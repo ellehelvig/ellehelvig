@@ -35,6 +35,10 @@ No standalone portrait file or testimonial file is tracked in the reviewed tree.
 Review images: excluded file paths
 ==================================
 
+The following historical design-review images were archived privately and removed
+from the current public tree on 10 December 2026. Their exclusions remain in force
+for historical copies and repository history.
+
 - `assets/review/after-dark.png`
 - `assets/review/after-light.png`
 - `assets/review/after-mobile-dark.png`
