@@ -8,21 +8,19 @@ I'm an HR and talent strategist with 10+ years in enterprise technology, includi
 
 M.S. · SHRM-SCP · Open to talent, AI enablement, and HR transformation leadership roles
 
-[LinkedIn](https://www.linkedin.com/in/ellehelvig/) · [Portfolio](https://ellehelvig.github.io/)
-
-[Project walkthroughs](https://ellehelvig.github.io/walkthroughs.html) · [Try](https://ellehelvig.github.io/) · [Evidence](https://github.com/ellehelvig/ellehelvig.github.io/blob/main/README.md)
+[LinkedIn](https://www.linkedin.com/in/ellehelvig/) · [Portfolio](https://ellehelvig.github.io/) · [Project walkthroughs](https://ellehelvig.github.io/walkthroughs.html)
 
 ## Selected work
 
-- **[HR AI Transformation Playbook](https://github.com/ellehelvig/hr-ai-transformation-playbook):** Choose an HR AI use case, redesign the work, and inspect a governed pilot decision on fictional evidence. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#playbook) · [Try](https://github.com/ellehelvig/hr-ai-transformation-playbook#try-a-pilot-evidence-review-no-packages) · [Evidence](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/docs/evidence-index.md)
+- **[HR AI Transformation Playbook](https://github.com/ellehelvig/hr-ai-transformation-playbook):** Choose an HR AI use case, redesign the work, and inspect a governed pilot decision on fictional evidence. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#playbook)
 
-- **[People Leadership OS](https://github.com/ellehelvig/people-leadership-os):** Run a fictional Office of the CPO through issues, a source-linked weekly brief, a project board and decision records. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#leadership-os) · [Try](https://github.com/ellehelvig/people-leadership-os#run-the-brief-check-locally) · [Evidence](https://github.com/ellehelvig/people-leadership-os/blob/main/briefs/2026-w46-cpo-brief.md)
+- **[People Leadership OS](https://github.com/ellehelvig/people-leadership-os):** Run a fictional Office of the CPO through issues, a source-linked weekly brief, a project board and decision records. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#leadership-os)
 
-- **[Resolve](https://github.com/ellehelvig/peopleops-resolution-agent):** a fictional HR request workflow that drafts answers from policy and pauses for human review. Keyword rules broke on paraphrased requests, so I added a model screen that can only escalate to a person, never clear a request. It routed every hidden concern in my test sets across three runs. It stays on a production hold until practitioners test it on cases I didn't write. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#resolve) · [Try](https://ellehelvig.github.io/peopleops-resolution-agent/) · [Evidence](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/evaluation-results.md)
+- **[Resolve](https://github.com/ellehelvig/peopleops-resolution-agent):** Explore a fictional HR request from policy lookup to simulated human review, and the routing failures that led me to test an escalation-only model screen. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#resolve)
 
-- **[Second Look](https://github.com/ellehelvig/second-look):** Follow a fictional candidate from an adverse decision to an explanation, data correction and reconsideration by a different reviewer. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#second-look) · [Try](https://github.com/ellehelvig/second-look#try-it) · [Evidence](https://github.com/ellehelvig/second-look/blob/main/docs/example-explanation.md)
+- **[Second Look](https://github.com/ellehelvig/second-look):** Follow a fictional candidate from an adverse decision to an explanation, data correction and reconsideration by a different reviewer. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#second-look)
 
-- **[Work Experiment Lab](https://elle-helvig-work-experiment-lab.lovable.app):** Compare synthetic workplace experiments, see accuracy block scaling, and record a decision with an owner and next review. The source remains private. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#work-experiment-lab) · [Try](https://elle-helvig-work-experiment-lab.lovable.app) · [Evidence](https://elle-helvig-work-experiment-lab.lovable.app/brief)
+- **[Work Experiment Lab](https://elle-helvig-work-experiment-lab.lovable.app):** Compare synthetic workplace experiments, see accuracy block scaling, and record a decision with an owner and next review. The source remains private. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#work-experiment-lab)
 
 ## What I bring
 
