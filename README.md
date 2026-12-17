@@ -1,36 +1,28 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/profile-modern-mobile.svg">
-  <img alt="Elle Helvig. Human insight. Applied AI. Work redesign, governance, and adoption." src="assets/profile-modern.svg" width="100%">
-</picture>
+# Elle Helvig
 
+I'm an HR and talent leader working on how people teams adopt AI: which work should change, who owns each decision, and how to evaluate the result.
 
-I'm an HR and talent strategist with 10+ years in enterprise technology, including Thomson Reuters, VMware, MongoDB, KPMG, and SAIC. I work on how people teams adopt AI: which work should change, who owns each decision, and how you know it helped. The projects below show that thinking in working form.
+**Seeking remote Director and Senior Manager roles in talent management, AI enablement, and HR transformation, primarily at technology companies.**
 
-M.S. · SHRM-SCP · Open to talent, AI enablement, and HR transformation leadership roles
+[Contact me on LinkedIn](https://www.linkedin.com/in/ellehelvig/) · [Portfolio](https://ellehelvig.github.io/) · [Project walkthroughs](https://ellehelvig.github.io/walkthroughs.html)
 
-[LinkedIn](https://www.linkedin.com/in/ellehelvig/) · [Portfolio](https://ellehelvig.github.io/) · [Project walkthroughs](https://ellehelvig.github.io/walkthroughs.html)
+## Start here: three work samples
 
-## Selected work
+1. **[HR AI Transformation Playbook](https://github.com/ellehelvig/hr-ai-transformation-playbook): work redesign and enablement.** I connected use-case selection, human ownership, manager practice and a pilot evidence review. Start with the [fictional People Partner example](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/01-use-cases/work-redesign-people-partner.md).
+2. **[People Leadership OS](https://github.com/ellehelvig/people-leadership-os): leadership operating rhythm.** I designed issue intake, decision records and a source-linked brief. The checker can flag a missing owner or stale issue; a person still judges the meaning. Read the [weekly brief](https://github.com/ellehelvig/people-leadership-os/blob/main/briefs/2026-w46-cpo-brief.md).
+3. **[Resolve](https://github.com/ellehelvig/peopleops-resolution-agent): HR workflow and evaluation judgment.** Familiar tests missed concerns in paraphrased requests. I kept those failures visible and tested an escalation-only model screen. [Try the fictional browser demo](https://ellehelvig.github.io/peopleops-resolution-agent/) or inspect the [results and limits](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/evaluation-results.md).
 
-- **[HR AI Transformation Playbook](https://github.com/ellehelvig/hr-ai-transformation-playbook):** Choose an HR AI use case, redesign the work, and inspect a governed pilot decision on fictional evidence. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#playbook)
+## Evidence and limits
 
-- **[People Leadership OS](https://github.com/ellehelvig/people-leadership-os):** Run a fictional Office of the CPO through issues, a source-linked weekly brief, a project board and decision records. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#leadership-os)
+The linked projects have runnable examples. The [dated validation record](docs/portfolio-audit-2026-12-17.md) identifies what ran, what passed and what was not tested. Passing tests establish software behavior on fictional cases, not effectiveness in an organization.
 
-- **[Resolve](https://github.com/ellehelvig/peopleops-resolution-agent):** Explore a fictional HR request from policy lookup to simulated human review, and the routing failures that led me to test an escalation-only model screen. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#resolve)
+All projects are independent and use invented data. I built them with AI-assisted development; the HR problems, operating models, and decision rules are mine. None claims production readiness or measured business outcomes. Resolve still needs an unseen practitioner evaluation and separate access, privacy and storage work before real use.
 
-- **[Second Look](https://github.com/ellehelvig/second-look):** Follow a fictional candidate from an adverse decision to an explanation, data correction and reconsideration by a different reviewer. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#second-look)
+## Background and more work
 
-- **[Work Experiment Lab](https://elle-helvig-work-experiment-lab.lovable.app):** Compare synthetic workplace experiments, see accuracy block scaling, and record a decision with an owner and next review. The source remains private. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#work-experiment-lab)
+10+ years in enterprise technology, including Thomson Reuters, VMware, MongoDB, KPMG, and SAIC. M.S. · SHRM-SCP.
 
-## What I bring
-
-- **Talent management and AI-enabled work redesign:** see the [People Partner work redesign](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/01-use-cases/work-redesign-people-partner.md), which splits a role into tasks for rules, AI, and people.
-- **Learning, adoption, and change management:** see the [HR AI literacy curriculum](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/04-enablement/hr-ai-literacy-curriculum.md) and the [adoption playbook](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/04-enablement/adoption-playbook.md).
-- **Running a leadership team's operating rhythm:** see the [operating rhythm](https://github.com/ellehelvig/people-leadership-os/blob/main/docs/operating-rhythm.md) and [weekly brief](https://github.com/ellehelvig/people-leadership-os/blob/main/briefs/2026-w46-cpo-brief.md) in People Leadership OS.
-- **HR operations with clear human accountability:** see how [Resolve](https://github.com/ellehelvig/peopleops-resolution-agent) holds every recommendation for a named reviewer.
-- **Evaluation and responsible AI governance:** see [Resolve's test results, failures included](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/evaluation-results.md), the [rules Second Look enforces in code](https://github.com/ellehelvig/second-look#rules-the-code-enforces), and the Playbook's [governance section](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/03-governance/README.md).
-
-All projects are independent and use invented data. I built them with AI-assisted development; the HR problems, operating models, and decision rules are mine. None claims production readiness or measured business outcomes.
+[Second Look](https://github.com/ellehelvig/second-look) explores explanation, correction and reconsideration after an adverse decision. [Work Experiment Lab](https://ellehelvig.github.io/walkthroughs.html#work-experiment-lab) shows how a quality safeguard changes a fictional scaling decision.
 
 <details>
 <summary>Content and rights</summary>
